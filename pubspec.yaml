@@ -1,0 +1,24 @@
+name: abrova_trace_dio
+description: "Abrova Trace for Dio: every request becomes a breadcrumb, failed requests are marked, and request timings can be reported to Trace."
+version: 0.1.0
+homepage: https://abrova.ir/docs/trace/flutter-sdk
+repository: https://github.com/Abrova-co/abrova-trace-dio
+documentation: https://abrova.ir/docs/trace/flutter-sdk
+
+environment:
+  sdk: ^3.8.1
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: ^5.4.0
+  abrova_trace_flutter_sdk:
+    hosted: https://center.abrova.ir/api/packages/abrova/pub
+    version: ^0.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  http: ^1.1.0
